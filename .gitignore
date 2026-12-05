@@ -1,0 +1,19 @@
+# 运行产物
+out/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 本地设置（含代理地址）
+config.json
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+.DS_Store
